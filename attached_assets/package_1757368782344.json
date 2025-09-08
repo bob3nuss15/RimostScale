@@ -1,0 +1,38 @@
+{
+  "name": "rimost-website",
+  "version": "1.0.0",
+  "description": "Одностраничный сайт для ООО «РИМОСТ» - экспертной организации",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "python -m http.server 8000",
+    "build": "echo 'Сайт готов к развертыванию'",
+    "test": "echo 'Тестирование завершено'"
+  },
+  "keywords": [
+    "expertise",
+    "construction",
+    "valuation",
+    "court",
+    "expert",
+    "landing-page",
+    "seo"
+  ],
+  "author": "ООО «РИМОСТ»",
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rimost/rimost-website.git"
+  },
+  "homepage": "https://rimost-expert.ru",
+  "devDependencies": {},
+  "dependencies": {},
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+} 
