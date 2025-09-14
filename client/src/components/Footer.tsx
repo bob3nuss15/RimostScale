@@ -16,7 +16,7 @@ export default function Footer() {
       <div className="container mx-auto px-4">
         <div className="grid md:grid-cols-4 gap-8">
           <div data-testid="footer-company">
-            <h3 className="text-white text-lg font-bold mb-4">ООО «РИМОСТ»</h3>
+            <h3 className="text-gray-100 text-lg font-bold mb-4">ООО «РИМОСТ»</h3>
             <p className="mb-4">Профессиональная экспертная организация с многолетним опытом работы.</p>
             <div className="flex space-x-4">
               <a href="#" className="text-gray-400 hover:text-white transition-colors" data-testid="social-facebook">
@@ -31,7 +31,7 @@ export default function Footer() {
             </div>
           </div>
           <div data-testid="footer-services">
-            <h4 className="text-white font-semibold mb-4">Услуги</h4>
+            <h4 className="text-gray-100 font-semibold mb-4">Услуги</h4>
             <ul className="space-y-2">
               <li>
                 <button 
@@ -72,7 +72,7 @@ export default function Footer() {
             </ul>
           </div>
           <div data-testid="footer-company-links">
-            <h4 className="text-white font-semibold mb-4">Компания</h4>
+            <h4 className="text-gray-100 font-semibold mb-4">Компания</h4>
             <ul className="space-y-2">
               <li>
                 <button 
@@ -107,7 +107,7 @@ export default function Footer() {
             </ul>
           </div>
           <div data-testid="footer-contacts">
-            <h4 className="text-white font-semibold mb-4">Контакты</h4>
+            <h4 className="text-gray-100 font-semibold mb-4">Контакты</h4>
             <ul className="space-y-2">
               <li>
                 <i className="fas fa-phone mr-2"></i>

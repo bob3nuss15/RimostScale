@@ -1,0 +1,77 @@
+PS C:\Users\ADMIN\Desktop\RimostScale\RimostScale> npm run dev
+
+> rest-express@1.0.0 dev
+
+"NODE_ENV" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+PS C:\Users\ADMIN\Desktop\RimostScale\RimostScale> npm run dev
+
+> rest-express@1.0.0 dev
+
+"NODE_ENV" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+PS C:\Users\ADMIN\Desktop\RimostScale\RimostScale> npm install
+npm warn deprecated @esbuild-kit/esm-loader@2.6.5: Merged into tsx: https://tsx.is
+npm warn deprecated @esbuild-kit/core-utils@3.3.2: Merged into tsx: https://tsx.is
+
+added 478 packages, and audited 479 packages in 18s
+
+63 packages are looking for funding
+  run `npm fund` for details
+
+11 vulnerabilities (3 low, 8 moderate)
+
+To address issues that do not require attention, run:
+  npm audit fix
+
+  npm audit fix --force
+
+Run `npm audit` for details.
+PS C:\Users\ADMIN\Desktop\RimostScale\RimostScale> npm run dev
+
+> rest-express@1.0.0 dev
+
+"NODE_ENV" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+PS C:\Users\ADMIN\Desktop\RimostScale\RimostScale> npm audit fix
+
+added 10 packages, removed 5 packages, changed 28 packages, and audited 484 packages in 19s
+
+65 packages are looking for funding
+  run `npm fund` for details
+
+# npm audit report
+
+esbuild  <=0.24.2
+Severity: moderate
+esbuild enables any website to send any requests to the development server and read the response - https://github.com/advisories/GHSA-67mh-4wv8-2f99
+fix available via `npm audit fix --force`
+Will install drizzle-kit@0.31.4, which is a breaking change
+node_modules/@esbuild-kit/core-utils/node_modules/esbuild
+node_modules/drizzle-kit/node_modules/esbuild
+  @esbuild-kit/core-utils  *
+  Depends on vulnerable versions of esbuild
+  node_modules/@esbuild-kit/core-utils
+    @esbuild-kit/esm-loader  *
+    Depends on vulnerable versions of @esbuild-kit/core-utils
+    node_modules/@esbuild-kit/esm-loader
+      drizzle-kit  0.9.1 - 0.9.54 || >=0.12.9
+      Depends on vulnerable versions of @esbuild-kit/esm-loader
+      Depends on vulnerable versions of esbuild
+      node_modules/drizzle-kit
+  vite  0.11.0 - 6.1.6
+  Depends on vulnerable versions of esbuild
+  node_modules/vite
+
+5 moderate severity vulnerabilities
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+PS C:\Users\ADMIN\Desktop\RimostScale\RimostScale> npm run dev
+
+> rest-express@1.0.0 dev
+> NODE_ENV=development tsx server/index.ts
+
+"NODE_ENV" не является внутренней или внешней
+командой, исполняемой программой или пакетным файлом.
+PS C:\Users\ADMIN\Desktop\RimostScale\RimostScale> 

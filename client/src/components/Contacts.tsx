@@ -51,7 +51,7 @@ export default function Contacts() {
     <section id="contacts" className="py-20 bg-gradient-to-r from-navy to-blue-900 text-white" data-testid="contacts-section">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
-          <h2 className="text-4xl lg:text-5xl font-bold mb-6">Связаться с нами</h2>
+          <h2 className="text-4xl lg:text-5xl font-bold mb-6 text-blue-100">Связаться с нами</h2>
           <p className="text-xl text-blue-100 max-w-3xl mx-auto">
             Готовы ответить на ваши вопросы и предоставить профессиональную консультацию
           </p>
@@ -61,7 +61,7 @@ export default function Contacts() {
           {/* Contact Information */}
           <div className="space-y-8" data-testid="contact-info">
             <div>
-              <h3 className="text-2xl font-bold mb-6">Контактная информация</h3>
+              <h3 className="text-2xl font-bold mb-6 text-blue-100">Контактная информация</h3>
               <div className="space-y-6">
                 <div className="flex items-center space-x-4" data-testid="contact-phone">
                   <div className="w-12 h-12 bg-white/10 rounded-xl flex items-center justify-center">
@@ -105,7 +105,7 @@ export default function Contacts() {
 
           {/* Contact Form */}
           <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-8" data-testid="contact-form-container">
-            <h3 className="text-2xl font-bold mb-6">Отправить заявку</h3>
+            <h3 className="text-2xl font-bold mb-6 text-blue-100">Отправить заявку</h3>
             <form className="space-y-6" onSubmit={handleSubmit} data-testid="contact-form">
               <div className="grid md:grid-cols-2 gap-6">
                 <div>

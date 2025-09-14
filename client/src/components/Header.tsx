@@ -42,9 +42,9 @@ export default function Header({ onCallbackClick }: HeaderProps) {
         <div className="container mx-auto px-4">
           <div className="flex items-center justify-between py-4">
             {/* Logo */}
-            <div className="text-white" data-testid="logo">
-              <h1 className="text-2xl font-bold mb-1">ООО «РИМОСТ»</h1>
-              <p className="text-sm text-gray-300">Экспертная организация</p>
+            <div data-testid="logo">
+              <h1 className="text-2xl font-bold mb-1 text-blue-100">ООО «РИМОСТ»</h1>
+              <p className="text-sm text-blue-200">Экспертная организация</p>
             </div>
             
             {/* Navigation */}
