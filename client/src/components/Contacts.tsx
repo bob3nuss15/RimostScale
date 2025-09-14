@@ -51,10 +51,29 @@ export default function Contacts() {
     <section id="contacts" className="py-20 bg-gradient-to-r from-navy to-blue-900 text-white" data-testid="contacts-section">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
-          <h2 className="text-4xl lg:text-5xl font-bold mb-6 text-blue-100">Связаться с нами</h2>
-          <p className="text-xl text-blue-100 max-w-3xl mx-auto">
-            Готовы ответить на ваши вопросы и предоставить профессиональную консультацию
-          </p>
+          <h2 className="text-4xl lg:text-5xl font-bold mb-8 text-blue-100">Связаться с нами</h2>
+          
+          {/* Premium info card */}
+          <div className="max-w-4xl mx-auto bg-white/95 backdrop-blur-lg rounded-3xl p-8 shadow-2xl border border-white/20 glass-effect">
+            <div className="flex items-center justify-center mb-6">
+              <div className="w-16 h-16 bg-gradient-to-r from-orange-500 to-orange-600 rounded-full flex items-center justify-center">
+                <i className="fas fa-handshake text-white text-2xl"></i>
+              </div>
+            </div>
+            <p className="text-2xl lg:text-3xl font-bold text-gray-800 mb-4">
+              Готовы ответить на ваши вопросы и предоставить профессиональную консультацию
+            </p>
+            <div className="flex items-center justify-center space-x-8 text-gray-600">
+              <div className="flex items-center">
+                <i className="fas fa-clock text-orange-500 mr-2"></i>
+                <span className="font-medium">Ответим в течение часа</span>
+              </div>
+              <div className="flex items-center">
+                <i className="fas fa-gift text-orange-500 mr-2"></i>
+                <span className="font-medium">Консультация бесплатно</span>
+              </div>
+            </div>
+          </div>
         </div>
 
         <div className="grid lg:grid-cols-2 gap-12">

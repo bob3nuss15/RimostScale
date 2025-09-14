@@ -73,7 +73,7 @@ export default function About() {
             {/* Certification badge */}
             <div className="absolute -bottom-6 -left-6 bg-white rounded-2xl p-6 shadow-xl border border-border" data-testid="certification-badge">
               <div className="text-center">
-                <i className="fas fa-certificate text-4xl text-primary mb-3"></i>
+                <i className="fas fa-certificate text-4xl mb-3 text-[#1bb052]"></i>
                 <div className="font-bold text-lg">Аттестованы</div>
                 <div className="text-sm text-muted-foreground">Министерством юстиции</div>
               </div>
