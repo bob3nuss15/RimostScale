@@ -18,7 +18,7 @@ export default function Services({ onServiceClick }: ServicesProps) {
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {/* Construction Technical Expertise */}
-          <div className="bg-card rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 service-hover border border-border" data-testid="service-construction">
+          <div className="bg-card rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 service-hover border border-border flex flex-col h-full" data-testid="service-construction">
             <div className="w-16 h-16 bg-gradient-to-r from-blue-500 to-blue-600 rounded-xl flex items-center justify-center mb-6">
               <i className="fas fa-hard-hat text-white text-2xl"></i>
             </div>
@@ -37,7 +37,7 @@ export default function Services({ onServiceClick }: ServicesProps) {
                 <span>Стоимость: от 15 000 ₽</span>
               </div>
             </div>
-            <ul className="space-y-2 text-sm text-muted-foreground mb-6">
+            <ul className="space-y-2 text-sm text-muted-foreground mb-6 flex-grow">
               <li className="flex items-start">
                 <i className="fas fa-check text-green-500 mt-1 mr-2 text-xs"></i>
                 <span>Контроль качества строительных работ и материалов</span>
@@ -61,7 +61,7 @@ export default function Services({ onServiceClick }: ServicesProps) {
           </div>
 
           {/* Flood Damage Assessment */}
-          <div className="bg-card rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 service-hover border border-border" data-testid="service-flood">
+          <div className="bg-card rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 service-hover border border-border flex flex-col h-full" data-testid="service-flood">
             <div className="w-16 h-16 bg-gradient-to-r from-cyan-500 to-cyan-600 rounded-xl flex items-center justify-center mb-6">
               <i className="fas fa-tint text-white text-2xl"></i>
             </div>
@@ -80,7 +80,7 @@ export default function Services({ onServiceClick }: ServicesProps) {
                 <span>Стоимость: от 8 000 ₽</span>
               </div>
             </div>
-            <ul className="space-y-2 text-sm text-muted-foreground mb-6">
+            <ul className="space-y-2 text-sm text-muted-foreground mb-6 flex-grow">
               <li className="flex items-start">
                 <i className="fas fa-check text-green-500 mt-1 mr-2 text-xs"></i>
                 <span>Установление причин и источников залива</span>
@@ -104,7 +104,7 @@ export default function Services({ onServiceClick }: ServicesProps) {
           </div>
 
           {/* Property Recognition as Residential */}
-          <div className="bg-card rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 service-hover border border-border" data-testid="service-residential">
+          <div className="bg-card rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 service-hover border border-border flex flex-col h-full" data-testid="service-residential">
             <div className="w-16 h-16 bg-gradient-to-r from-green-500 to-green-600 rounded-xl flex items-center justify-center mb-6">
               <i className="fas fa-home text-white text-2xl"></i>
             </div>
@@ -123,7 +123,7 @@ export default function Services({ onServiceClick }: ServicesProps) {
                 <span>Стоимость: от 12 000 ₽</span>
               </div>
             </div>
-            <ul className="space-y-2 text-sm text-muted-foreground mb-6">
+            <ul className="space-y-2 text-sm text-muted-foreground mb-6 flex-grow">
               <li className="flex items-start">
                 <i className="fas fa-check text-green-500 mt-1 mr-2 text-xs"></i>
                 <span>Оценка пригодности для проживания</span>
@@ -147,7 +147,7 @@ export default function Services({ onServiceClick }: ServicesProps) {
           </div>
 
           {/* Commodity Expertise */}
-          <div className="bg-card rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 service-hover border border-border" data-testid="service-commodity">
+          <div className="bg-card rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 service-hover border border-border flex flex-col h-full" data-testid="service-commodity">
             <div className="w-16 h-16 bg-gradient-to-r from-purple-500 to-purple-600 rounded-xl flex items-center justify-center mb-6">
               <i className="fas fa-box text-white text-2xl"></i>
             </div>
@@ -166,7 +166,7 @@ export default function Services({ onServiceClick }: ServicesProps) {
                 <span>Стоимость: от 15 000 ₽</span>
               </div>
             </div>
-            <ul className="space-y-2 text-sm text-muted-foreground mb-6">
+            <ul className="space-y-2 text-sm text-muted-foreground mb-6 flex-grow">
               <li className="flex items-start">
                 <i className="fas fa-check text-green-500 mt-1 mr-2 text-xs"></i>
                 <span>Анализ качества товаров и продукции</span>
@@ -190,7 +190,7 @@ export default function Services({ onServiceClick }: ServicesProps) {
           </div>
 
           {/* Valuation Expertise */}
-          <div className="bg-card rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 service-hover border border-border" data-testid="service-valuation">
+          <div className="bg-card rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 service-hover border border-border flex flex-col h-full" data-testid="service-valuation">
             <div className="w-16 h-16 bg-gradient-to-r from-orange-500 to-orange-600 rounded-xl flex items-center justify-center mb-6">
               <i className="fas fa-calculator text-white text-2xl"></i>
             </div>
@@ -209,7 +209,7 @@ export default function Services({ onServiceClick }: ServicesProps) {
                 <span>Стоимость: от 10 000 ₽</span>
               </div>
             </div>
-            <ul className="space-y-2 text-sm text-muted-foreground mb-6">
+            <ul className="space-y-2 text-sm text-muted-foreground mb-6 flex-grow">
               <li className="flex items-start">
                 <i className="fas fa-check text-green-500 mt-1 mr-2 text-xs"></i>
                 <span>Недвижимость всех типов</span>
@@ -233,7 +233,7 @@ export default function Services({ onServiceClick }: ServicesProps) {
           </div>
 
           {/* Legal Expertise */}
-          <div className="bg-card rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 service-hover border border-border" data-testid="service-legal">
+          <div className="bg-card rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 service-hover border border-border flex flex-col h-full" data-testid="service-legal">
             <div className="w-16 h-16 bg-gradient-to-r from-red-500 to-red-600 rounded-xl flex items-center justify-center mb-6">
               <i className="fas fa-gavel text-white text-2xl"></i>
             </div>
@@ -252,7 +252,7 @@ export default function Services({ onServiceClick }: ServicesProps) {
                 <span>Стоимость: от 20 000 ₽</span>
               </div>
             </div>
-            <ul className="space-y-2 text-sm text-muted-foreground mb-6">
+            <ul className="space-y-2 text-sm text-muted-foreground mb-6 flex-grow">
               <li className="flex items-start">
                 <i className="fas fa-check text-green-500 mt-1 mr-2 text-xs"></i>
                 <span>Арбитражные споры</span>
