@@ -23,7 +23,9 @@ export default function Services({ onServiceClick }: ServicesProps) {
     >
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
-          <h2 className="text-4xl lg:text-5xl font-bold mb-6">Наши услуги</h2>
+          <h2 className="text-4xl lg:text-5xl font-bold mb-6">
+            Наши <span className="text-gradient">услуги</span>
+          </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
             Полный спектр экспертных услуг для физических и юридических лиц.
             Профессиональные заключения для суда, банков, нотариусов и сделок.
