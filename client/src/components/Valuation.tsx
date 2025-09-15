@@ -1,3 +1,5 @@
+import { Building, Home, Map, Store, Hammer, Car, Truck, Settings, Monitor, Factory, TrendingUp, FileText, Lightbulb, Scale, Check, Building2, Handshake } from 'lucide-react';
+
 export default function Valuation() {
   return (
     <section id="valuation" className="py-20 bg-gradient-to-r from-blue-50 to-indigo-50" data-testid="valuation-section">
@@ -14,7 +16,7 @@ export default function Valuation() {
 
         <div className="grid lg:grid-cols-3 gap-8 mb-16">
           {/* Real Estate Valuation */}
-          <div className="bg-white rounded-2xl p-8 shadow-lg border border-border" data-testid="valuation-real-estate">
+          <div className="bg-white rounded-2xl p-8 shadow-lg border border-border hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 hover:scale-105 group cursor-pointer" data-testid="valuation-real-estate">
             <img 
               src="https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=400" 
               alt="Документы для оценки недвижимости" 
@@ -24,24 +26,24 @@ export default function Valuation() {
             <h3 className="text-2xl font-bold mb-4">Оценка недвижимости</h3>
             <p className="text-muted-foreground mb-6">Определение рыночной, кадастровой и ликвидационной стоимости объектов недвижимости.</p>
             <ul className="space-y-3 text-sm">
-              <li className="flex items-start">
-                <i className="fas fa-building text-primary mr-3 mt-1"></i>
+              <li className="flex items-start group-hover:text-blue-600 transition-colors duration-300">
+                <Building className="w-5 h-5 text-primary mr-3 mt-0.5 flex-shrink-0" />
                 <span>Квартиры и комнаты</span>
               </li>
-              <li className="flex items-start">
-                <i className="fas fa-home text-primary mr-3 mt-1"></i>
+              <li className="flex items-start group-hover:text-blue-600 transition-colors duration-300">
+                <Home className="w-5 h-5 text-primary mr-3 mt-0.5 flex-shrink-0" />
                 <span>Дома, коттеджи, дачи</span>
               </li>
-              <li className="flex items-start">
-                <i className="fas fa-map text-primary mr-3 mt-1"></i>
+              <li className="flex items-start group-hover:text-blue-600 transition-colors duration-300">
+                <Map className="w-5 h-5 text-primary mr-3 mt-0.5 flex-shrink-0" />
                 <span>Земельные участки</span>
               </li>
-              <li className="flex items-start">
-                <i className="fas fa-store text-primary mr-3 mt-1"></i>
+              <li className="flex items-start group-hover:text-blue-600 transition-colors duration-300">
+                <Store className="w-5 h-5 text-primary mr-3 mt-0.5 flex-shrink-0" />
                 <span>Коммерческая недвижимость</span>
               </li>
-              <li className="flex items-start">
-                <i className="fas fa-hammer text-primary mr-3 mt-1"></i>
+              <li className="flex items-start group-hover:text-blue-600 transition-colors duration-300">
+                <Hammer className="w-5 h-5 text-primary mr-3 mt-0.5 flex-shrink-0" />
                 <span>Объекты незавершенного строительства</span>
               </li>
             </ul>

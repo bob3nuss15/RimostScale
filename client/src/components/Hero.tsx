@@ -1,3 +1,5 @@
+import { Hammer, Home, Scale } from 'lucide-react';
+
 interface HeroProps {
   onConsultationClick: () => void;
   onExpertiseClick: () => void;
@@ -21,14 +23,14 @@ export default function Hero({ onConsultationClick, onExpertiseClick }: HeroProp
             <div className="flex flex-col sm:flex-row gap-4">
               <button 
                 onClick={onConsultationClick}
-                className="bg-gradient-to-r from-blue-600 to-blue-700 text-white px-8 py-4 rounded-xl text-lg font-semibold hover:from-blue-700 hover:to-blue-800 transition-all duration-300 shadow-lg hover:shadow-xl"
+                className="bg-gradient-to-r from-blue-600 to-blue-700 text-white px-8 py-4 rounded-xl text-lg font-semibold hover:from-blue-700 hover:to-blue-800 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 active:scale-98 focus:ring-4 focus:ring-blue-500/20"
                 data-testid="button-consultation"
               >
                 Получить консультацию
               </button>
               <button 
                 onClick={onExpertiseClick}
-                className="bg-gradient-to-r from-orange-500 to-orange-600 text-white px-8 py-4 rounded-xl text-lg font-semibold hover:from-orange-600 hover:to-orange-700 transition-all duration-300 shadow-lg hover:shadow-xl"
+                className="bg-gradient-to-r from-orange-500 to-orange-600 text-white px-8 py-4 rounded-xl text-lg font-semibold hover:from-orange-600 hover:to-orange-700 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 active:scale-98 focus:ring-4 focus:ring-orange-500/20"
                 data-testid="button-expertise"
               >
                 Заказать экспертизу
@@ -64,35 +66,35 @@ export default function Hero({ onConsultationClick, onExpertiseClick }: HeroProp
             
             {/* Floating Info Cards */}
             <div className="absolute -right-4 top-1/4 space-y-4" data-testid="floating-cards">
-              <div className="glass-effect p-4 rounded-xl shadow-lg animate-pulse" data-testid="card-construction">
+              <div className="glass-effect p-4 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 hover:scale-105 cursor-pointer group" data-testid="card-construction">
                 <div className="flex items-center space-x-3">
-                  <div className="w-10 h-10 bg-gradient-to-r from-blue-500 to-blue-600 rounded-lg flex items-center justify-center">
-                    <i className="fas fa-hammer text-white"></i>
+                  <div className="w-10 h-10 bg-gradient-to-r from-blue-500 to-blue-600 rounded-lg flex items-center justify-center group-hover:from-blue-600 group-hover:to-blue-700 transition-all duration-300">
+                    <Hammer className="w-5 h-5 text-white" />
                   </div>
                   <div>
-                    <div className="font-semibold text-sm">Строительная</div>
+                    <div className="font-semibold text-sm group-hover:text-blue-600 transition-colors">Строительная</div>
                     <div className="text-xs text-muted-foreground">экспертиза</div>
                   </div>
                 </div>
               </div>
-              <div className="glass-effect p-4 rounded-xl shadow-lg animate-pulse" style={{animationDelay: '0.2s'}} data-testid="card-valuation">
+              <div className="glass-effect p-4 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 hover:scale-105 cursor-pointer group" style={{animationDelay: '0.2s'}} data-testid="card-valuation">
                 <div className="flex items-center space-x-3">
-                  <div className="w-10 h-10 bg-gradient-to-r from-orange-500 to-orange-600 rounded-lg flex items-center justify-center">
-                    <i className="fas fa-home text-white"></i>
+                  <div className="w-10 h-10 bg-gradient-to-r from-orange-500 to-orange-600 rounded-lg flex items-center justify-center group-hover:from-orange-600 group-hover:to-orange-700 transition-all duration-300">
+                    <Home className="w-5 h-5 text-white" />
                   </div>
                   <div>
-                    <div className="font-semibold text-sm">Оценка</div>
+                    <div className="font-semibold text-sm group-hover:text-orange-600 transition-colors">Оценка</div>
                     <div className="text-xs text-muted-foreground">недвижимости</div>
                   </div>
                 </div>
               </div>
-              <div className="glass-effect p-4 rounded-xl shadow-lg animate-pulse" style={{animationDelay: '0.4s'}} data-testid="card-legal">
+              <div className="glass-effect p-4 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 hover:scale-105 cursor-pointer group" style={{animationDelay: '0.4s'}} data-testid="card-legal">
                 <div className="flex items-center space-x-3">
-                  <div className="w-10 h-10 bg-gradient-to-r from-green-500 to-green-600 rounded-lg flex items-center justify-center">
-                    <i className="fas fa-gavel text-white"></i>
+                  <div className="w-10 h-10 bg-gradient-to-r from-green-500 to-green-600 rounded-lg flex items-center justify-center group-hover:from-green-600 group-hover:to-green-700 transition-all duration-300">
+                    <Scale className="w-5 h-5 text-white" />
                   </div>
                   <div>
-                    <div className="font-semibold text-sm">Судебная</div>
+                    <div className="font-semibold text-sm group-hover:text-green-600 transition-colors">Судебная</div>
                     <div className="text-xs text-muted-foreground">экспертиза</div>
                   </div>
                 </div>

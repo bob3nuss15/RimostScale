@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { useToast } from "@/hooks/use-toast";
+import { Handshake, Clock, Gift, Phone, Mail, MapPin } from 'lucide-react';
 
 export default function Contacts() {
   const [formData, setFormData] = useState({
@@ -56,20 +57,20 @@ export default function Contacts() {
           {/* Premium info card */}
           <div className="max-w-4xl mx-auto bg-white/95 backdrop-blur-lg rounded-3xl p-8 shadow-2xl border border-white/20 glass-effect">
             <div className="flex items-center justify-center mb-6">
-              <div className="w-16 h-16 bg-gradient-to-r from-orange-500 to-orange-600 rounded-full flex items-center justify-center">
-                <i className="fas fa-handshake text-white text-2xl"></i>
+              <div className="w-16 h-16 bg-gradient-to-r from-orange-500 to-orange-600 rounded-full flex items-center justify-center hover:from-orange-600 hover:to-orange-700 transition-all duration-300 hover:scale-110 cursor-pointer">
+                <Handshake className="w-8 h-8 text-white" />
               </div>
             </div>
             <p className="text-2xl lg:text-3xl font-bold text-gray-800 mb-4">
               Готовы ответить на ваши вопросы и предоставить профессиональную консультацию
             </p>
             <div className="flex items-center justify-center space-x-8 text-gray-600">
-              <div className="flex items-center">
-                <i className="fas fa-clock text-orange-500 mr-2"></i>
+              <div className="flex items-center hover:text-orange-600 transition-colors duration-300 cursor-pointer">
+                <Clock className="w-5 h-5 text-orange-500 mr-2" />
                 <span className="font-medium">Ответим в течение часа</span>
               </div>
-              <div className="flex items-center">
-                <i className="fas fa-gift text-orange-500 mr-2"></i>
+              <div className="flex items-center hover:text-orange-600 transition-colors duration-300 cursor-pointer">
+                <Gift className="w-5 h-5 text-orange-500 mr-2" />
                 <span className="font-medium">Консультация бесплатно</span>
               </div>
             </div>
@@ -82,39 +83,39 @@ export default function Contacts() {
             <div>
               <h3 className="text-2xl font-bold mb-6 text-blue-100">Контактная информация</h3>
               <div className="space-y-6">
-                <div className="flex items-center space-x-4" data-testid="contact-phone">
-                  <div className="w-12 h-12 bg-white/10 rounded-xl flex items-center justify-center">
-                    <i className="fas fa-phone text-white"></i>
+                <div className="flex items-center space-x-4 hover:bg-white/5 p-3 rounded-xl transition-all duration-300 cursor-pointer group" data-testid="contact-phone">
+                  <div className="w-12 h-12 bg-white/10 rounded-xl flex items-center justify-center group-hover:bg-white/20 group-hover:scale-110 transition-all duration-300">
+                    <Phone className="w-5 h-5 text-white" />
                   </div>
                   <div>
-                    <div className="font-semibold">Телефон</div>
+                    <div className="font-semibold group-hover:text-orange-300 transition-colors">Телефон</div>
                     <a href="tel:+74951234567" className="text-blue-100 hover:text-white transition-colors">+7 (495) 123-45-67</a>
                   </div>
                 </div>
-                <div className="flex items-center space-x-4" data-testid="contact-email">
-                  <div className="w-12 h-12 bg-white/10 rounded-xl flex items-center justify-center">
-                    <i className="fas fa-envelope text-white"></i>
+                <div className="flex items-center space-x-4 hover:bg-white/5 p-3 rounded-xl transition-all duration-300 cursor-pointer group" data-testid="contact-email">
+                  <div className="w-12 h-12 bg-white/10 rounded-xl flex items-center justify-center group-hover:bg-white/20 group-hover:scale-110 transition-all duration-300">
+                    <Mail className="w-5 h-5 text-white" />
                   </div>
                   <div>
-                    <div className="font-semibold">Email</div>
+                    <div className="font-semibold group-hover:text-orange-300 transition-colors">Email</div>
                     <a href="mailto:info@rimost-expert.ru" className="text-blue-100 hover:text-white transition-colors">info@rimost-expert.ru</a>
                   </div>
                 </div>
-                <div className="flex items-start space-x-4" data-testid="contact-address">
-                  <div className="w-12 h-12 bg-white/10 rounded-xl flex items-center justify-center flex-shrink-0">
-                    <i className="fas fa-map-marker-alt text-white"></i>
+                <div className="flex items-start space-x-4 hover:bg-white/5 p-3 rounded-xl transition-all duration-300 cursor-pointer group" data-testid="contact-address">
+                  <div className="w-12 h-12 bg-white/10 rounded-xl flex items-center justify-center flex-shrink-0 group-hover:bg-white/20 group-hover:scale-110 transition-all duration-300">
+                    <MapPin className="w-5 h-5 text-white" />
                   </div>
                   <div>
-                    <div className="font-semibold">Адрес</div>
+                    <div className="font-semibold group-hover:text-orange-300 transition-colors">Адрес</div>
                     <div className="text-blue-100">г. Москва, ул. Примерная, д. 1, оф. 100</div>
                   </div>
                 </div>
-                <div className="flex items-center space-x-4" data-testid="contact-hours">
-                  <div className="w-12 h-12 bg-white/10 rounded-xl flex items-center justify-center">
-                    <i className="fas fa-clock text-white"></i>
+                <div className="flex items-center space-x-4 hover:bg-white/5 p-3 rounded-xl transition-all duration-300 cursor-pointer group" data-testid="contact-hours">
+                  <div className="w-12 h-12 bg-white/10 rounded-xl flex items-center justify-center group-hover:bg-white/20 group-hover:scale-110 transition-all duration-300">
+                    <Clock className="w-5 h-5 text-white" />
                   </div>
                   <div>
-                    <div className="font-semibold">Время работы</div>
+                    <div className="font-semibold group-hover:text-orange-300 transition-colors">Время работы</div>
                     <div className="text-blue-100">Пн-Пт: 9:00 - 18:00</div>
                   </div>
                 </div>
