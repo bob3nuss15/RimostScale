@@ -23,9 +23,7 @@ export default function Services({ onServiceClick }: ServicesProps) {
     >
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
-          <h2 className="text-4xl lg:text-5xl font-bold mb-6">
-            Наши <span className="text-gradient">услуги</span>
-          </h2>
+          <h2 className="text-4xl lg:text-5xl font-bold mb-6">Наши услуги</h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
             Полный спектр экспертных услуг для физических и юридических лиц.
             Профессиональные заключения для суда, банков, нотариусов и сделок.
@@ -75,7 +73,7 @@ export default function Services({ onServiceClick }: ServicesProps) {
             </ul>
             <button
               onClick={() => onServiceClick("construction")}
-              className="w-full bg-gradient-to-r from-blue-500 to-blue-600 text-white py-3 rounded-lg font-medium hover:from-blue-600 hover:to-blue-700 transition-all duration-300 transform hover:scale-105 active:scale-95 shadow-md hover:shadow-lg"
+              className="w-full bg-gradient-to-r from-blue-500 to-blue-600 text-black py-3 rounded-lg font-medium hover:from-blue-600 hover:to-blue-700 transition-all duration-300 transform hover:scale-105 active:scale-95 shadow-md hover:shadow-lg"
               data-testid="button-service-construction"
             >
               Подробнее

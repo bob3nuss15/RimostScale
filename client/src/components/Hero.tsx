@@ -20,13 +20,12 @@ export default function Hero({
           <div className="space-y-8 fade-in-up" data-testid="hero-content">
             <h1 className="text-5xl lg:text-6xl font-bold leading-tight">
               <br />
-              Профессиональная экспертиза в Москве
+              Профессиональная экспертиза в Москве и по всей России
             </h1>
             <p className="text-xl text-muted-foreground leading-relaxed">
-              ООО «РИМОСТ» — ведущая экспертная организация, специализирующаяся
-              на строительно-технических экспертизах, оценке недвижимости для
-              суда, товароведческих экспертизах. Работаем по всей России с
-              аккредитованными экспертами.
+              ООО "Римост" - ведущая экспертная организация, специализирующая на
+              экспертизах признания частного дома жилым, строительно-технических
+              экспертизах и оценка всех видов собственности.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <button
@@ -38,7 +37,7 @@ export default function Hero({
               </button>
               <button
                 onClick={onExpertiseClick}
-                className="bg-gradient-to-r from-orange-500 to-orange-600 text-white px-8 py-4 rounded-xl text-lg font-semibold hover:from-orange-600 hover:to-orange-700 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 active:scale-98 focus:ring-4 focus:ring-orange-500/20"
+                className="bg-gradient-to-r from-orange-500 to-orange-600 text-black px-8 py-4 rounded-xl text-lg font-semibold hover:from-orange-600 hover:to-orange-700 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 active:scale-98 focus:ring-4 focus:ring-orange-500/20"
                 data-testid="button-expertise"
               >
                 Заказать экспертизу
@@ -88,7 +87,7 @@ export default function Hero({
           <div className="relative" data-testid="hero-image">
             {/* Professional expert examining construction materials */}
             <img
-              src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&h=800"
+              src="https://urdis.ru/images/services/stroitelno-tekhnicheskaya-ekspertiza-002.jpg"
               alt="Профессиональный эксперт проводит строительно-техническую экспертизу"
               className="rounded-2xl shadow-2xl w-full h-auto"
               data-testid="hero-main-image"
